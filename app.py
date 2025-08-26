@@ -23,22 +23,22 @@ variable_labels = {
 
 category_labels = {
     'axion_nops': 'Axion (Nevertreated)',
-    'shell': 'Shell',
-    'ypf': 'YPF',
+    'shell_aux': 'Shell',
+    'ypf_aux': 'YPF',
     'ps_expres': 'Parada Sanguchera Express',
     'ps_normal': 'Parada Sanguchera Normal',
-    'tratada': 'Parada Sanguchera',
+    'tratada_aux': 'Parada Sanguchera',
     # ...agrega más si es necesario
 }
 
 # Colores personalizados para cada categoría de 'id'
 custom_colors = {
-    'tratada': 'rgb(196, 77, 138)',
+    'tratada_aux': 'rgb(196, 77, 138)',
     'ps_expres': 'rgb(196, 77, 138)',
     'ps_normal': 'rgb(196, 77, 138)',
     'axion_nops': 'rgb(198,0,101)',
-    'shell': 'rgb(255,209,0)',
-    'ypf': 'rgb(65, 109, 204)'
+    'shell_aux': 'rgb(255,209,0)',
+    'ypf_aux': 'rgb(65, 109, 204)'
 }
 
 
