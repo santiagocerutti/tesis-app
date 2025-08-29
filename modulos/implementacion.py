@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from modulos.graficos import figura_implementacion
+from modulos.grafico_implementacion import figura_implementacion
 
 def implementacion():
     st.title("Implementación de las Paradas Sangucheras")

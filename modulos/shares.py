@@ -1,6 +1,6 @@
 import streamlit as st
 
 def otro_grafico():
-    st.title("Otro gráfico")
-    st.markdown("Aquí puedes agregar otro gráfico o visualización.")
+    st.title("Participación de PS en el total de AXION")
+    st.markdown("en construcción...")
     # Ejemplo: st.write("Próximamente...")
